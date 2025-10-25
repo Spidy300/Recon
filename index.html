@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recon- Watch Anime Online</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-play-circle"></i>
+                <span>Recon</span>
+            </div>
+            <div class="search-container">
+                <input type="search" id="search-input" placeholder="Search for an anime...">
+                <button id="search-button">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="watch-section">
+            <div class="anime-header">
+                <h2 id="anime-title">Select an anime to watch</h2>
+                <p id="anime-description"></p>
+            </div>
+            
+            <div class="video-container">
+                <div class="player-placeholder">
+                    <i class="fas fa-play-circle"></i>
+                    <p>Select an episode to start watching</p>
+                </div>
+                <video id="video-player" controls style="display: none;"></video>
+            </div>
+            
+            <div class="streamwish-info">
+                <strong>StreamWish Player</strong> - If videos don't load, try:
+                <br>1. Disabling ad-blocker | 2. Using the external link | 3. Refreshing the page
+            </div>
+            
+            <div class="episodes-container">
+                <h3>Episodes</h3>
+                <div id="episode-list"></div>
+                
+                <div class="episode-nav">
+                    <button id="prev-episodes" class="nav-btn" disabled>
+                        <i class="fas fa-chevron-left"></i> Previous
+                    </button>
+                    <span id="episode-range">Episodes 1-24</span>
+                    <button id="next-episodes" class="nav-btn" disabled>
+                        Next <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="results-section">
+            <h2 class="section-title">Search Results</h2>
+            <div id="results-grid"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
